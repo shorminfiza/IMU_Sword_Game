@@ -1,0 +1,39 @@
+{
+  "model_name": "Gradient Boosting",
+  "params": {
+    "max_iter": 100,
+    "learning_rate": 0.1
+  },
+  "dataset": "session_1",
+  "classes": [
+    "UP",
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "REST"
+  ],
+  "channels": [
+    "off_x",
+    "off_y",
+    "off_z",
+    "rate_x",
+    "rate_y",
+    "rate_z"
+  ],
+  "prep": {
+    "rate": 100.0,
+    "window_s": 0.5,
+    "step_s": 0.1,
+    "smooth": 5,
+    "reaction_trim_s": 0.4,
+    "min_motion_deg": 6.0
+  },
+  "simulated": false,
+  "created": "2026-12-15 01:54:21",
+  "validation": "20% of repetitions held out",
+  "recordings": [
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\session_1\\sessions\\session_02_20261215_015018.csv"
+  ],
+  "accuracy": 1.0,
+  "f1": 1.0
+}

@@ -1,0 +1,17 @@
+Gradient Boosting: accuracy 97.0%, balanced 97.8%, macro F1 95.4%
+Test: 20% of repetitions held out. 1 recording(s), 36 trials.
+Windows: UP 182, DOWN 185, LEFT 182, RIGHT 181, REST 1925
+The saved model was refitted on all the data.
+Repetitions of one sitting are alike: expect lower accuracy after re-fitting the band.
+
+              precision    recall  f1-score   support
+
+          UP      0.833     1.000     0.909        40
+        DOWN      1.000     0.927     0.962        41
+        LEFT      1.000     1.000     1.000        41
+       RIGHT      0.851     1.000     0.920        40
+        REST      0.993     0.965     0.979       429
+
+    accuracy                          0.970       591
+   macro avg      0.935     0.978     0.954       591
+weighted avg      0.973     0.970     0.970       591

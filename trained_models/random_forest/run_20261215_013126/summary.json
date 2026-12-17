@@ -1,0 +1,43 @@
+{
+  "model_name": "Random Forest",
+  "params": {
+    "n_estimators": 120,
+    "max_depth": 0
+  },
+  "dataset": "take1",
+  "classes": [
+    "UP",
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "REST"
+  ],
+  "channels": [
+    "off_x",
+    "off_y",
+    "off_z",
+    "rate_x",
+    "rate_y",
+    "rate_z"
+  ],
+  "prep": {
+    "rate": 100.0,
+    "window_s": 0.5,
+    "step_s": 0.1,
+    "smooth": 5,
+    "reaction_trim_s": 0.4,
+    "min_motion_deg": 6.0
+  },
+  "simulated": false,
+  "created": "2026-12-15 01:31:26",
+  "validation": "20% of repetitions held out",
+  "recordings": [
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\take1\\UP\\UP_20261214_015457.csv",
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\take1\\LEFT\\LEFT_20261214_015532.csv",
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\take1\\REST\\REST_20261214_015558.csv",
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\take1\\RIGHT\\RIGHT_20261214_015628.csv",
+    "D:\\IMU_Game\\BioWave_IMU\\datasets\\take1\\DOWN\\DOWN_20261214_015657.csv"
+  ],
+  "accuracy": 0.8846153846153846,
+  "f1": 0.8816239316239317
+}

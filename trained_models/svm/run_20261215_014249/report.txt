@@ -1,0 +1,17 @@
+SVM: accuracy 98.6%, balanced 98.7%, macro F1 97.9%
+Test: 20% of repetitions held out. 1 recording(s), 36 trials.
+Windows: UP 182, DOWN 185, LEFT 182, RIGHT 181, REST 1925
+The saved model was refitted on all the data.
+Repetitions of one sitting are alike: expect lower accuracy after re-fitting the band.
+
+              precision    recall  f1-score   support
+
+          UP      1.000     0.975     0.987        40
+        DOWN      1.000     1.000     1.000        41
+        LEFT      0.930     0.976     0.952        41
+       RIGHT      0.930     1.000     0.964        40
+        REST      0.995     0.986     0.991       429
+
+    accuracy                          0.986       591
+   macro avg      0.971     0.987     0.979       591
+weighted avg      0.987     0.986     0.987       591

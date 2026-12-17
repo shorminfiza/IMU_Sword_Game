@@ -1,0 +1,17 @@
+Random Forest: accuracy 97.0%, balanced 99.2%, macro F1 95.5%
+Test: 20% of repetitions held out. 1 recording(s), 36 trials.
+Windows: UP 182, DOWN 185, LEFT 182, RIGHT 181, REST 1925
+The saved model was refitted on all the data.
+Repetitions of one sitting are alike: expect lower accuracy after re-fitting the band.
+
+              precision    recall  f1-score   support
+
+          UP      0.851     1.000     0.920        40
+        DOWN      1.000     1.000     1.000        41
+        LEFT      1.000     1.000     1.000        41
+       RIGHT      0.784     1.000     0.879        40
+        REST      1.000     0.958     0.979       429
+
+    accuracy                          0.970       591
+   macro avg      0.927     0.992     0.955       591
+weighted avg      0.975     0.970     0.971       591

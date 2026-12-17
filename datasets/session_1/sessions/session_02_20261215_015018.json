@@ -1,0 +1,32 @@
+{
+  "participant": "02",
+  "hand": "right",
+  "session_day": 1,
+  "labels": [
+    "UP",
+    "DOWN",
+    "LEFT",
+    "RIGHT"
+  ],
+  "reps": 9,
+  "prepare_s": 1.0,
+  "perform_s": 3.0,
+  "return_s": 1.0,
+  "rest_s": 1.0,
+  "record_rest": true,
+  "simulated": false,
+  "source": "wifi://10.179.155.98",
+  "firmware": "",
+  "interrupted": false,
+  "completed_cycles": 36,
+  "planned_cycles": 36,
+  "pauses": 1,
+  "samples": 3279,
+  "fields": [
+    "roll",
+    "pitch",
+    "yaw"
+  ],
+  "duration_s": 221.668,
+  "created": "20261215_015018"
+}

@@ -1,0 +1,17 @@
+Extra Trees: accuracy 96.8%, balanced 96.0%, macro F1 95.1%
+Test: 20% of repetitions held out. 1 recording(s), 36 trials.
+Windows: UP 182, DOWN 185, LEFT 182, RIGHT 181, REST 1925
+The saved model was refitted on all the data.
+Repetitions of one sitting are alike: expect lower accuracy after re-fitting the band.
+
+              precision    recall  f1-score   support
+
+          UP      1.000     1.000     1.000        40
+        DOWN      1.000     0.829     0.907        41
+        LEFT      1.000     1.000     1.000        41
+       RIGHT      0.769     1.000     0.870        40
+        REST      0.983     0.972     0.978       429
+
+    accuracy                          0.968       591
+   macro avg      0.951     0.960     0.951       591
+weighted avg      0.972     0.968     0.969       591

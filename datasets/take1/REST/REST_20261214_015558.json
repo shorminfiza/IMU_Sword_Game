@@ -1,0 +1,16 @@
+{
+  "interrupted": false,
+  "simulated": false,
+  "source": "wifi://10.179.155.98",
+  "firmware": "",
+  "notes": "",
+  "label": "REST",
+  "samples": 231,
+  "fields": [
+    "roll",
+    "pitch",
+    "yaw"
+  ],
+  "duration_s": 14.934,
+  "created": "20261214_015558"
+}
